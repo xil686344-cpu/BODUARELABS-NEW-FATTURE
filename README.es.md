@@ -4,6 +4,8 @@
 
 ![Fatture: fotografía, analiza, archiva tus tickets](docs/screenshot-fatture-es.png)
 
+![Demo Fatture: fotografía, analiza, revisa, archiva, paso a paso](docs/demo-fatture-es.gif)
+
 Web app, tu **archivo local de facturas y tickets**: fotografía el ticket, pega el texto, extracción automática de proveedor, fecha, importe e IVA — con aviso de datos sensibles, total del mes, gráfico mensual, búsqueda por etiquetas y exportación CSV/TXT. Todo queda en tu dispositivo. Funciona en **Mac, PC, iOS y Android**. ★ BoduareLabs ©.
 
 ## Funciones
