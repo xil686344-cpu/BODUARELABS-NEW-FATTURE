@@ -4,6 +4,8 @@
 
 ![Fatture: fotografa, analizza, archivia gli scontrini](docs/screenshot-fatture-it.png)
 
+![Demo Fatture: fotografa, analizza, controlla, archivia, passo passo](docs/demo-fatture-it.gif)
+
 Web app, il tuo **archivio locale di fatture e scontrini**: fotografa lo scontrino, incolla il testo, estrazione automatica di fornitore, data, importo e P.IVA — con avviso dati sensibili, totale del mese, grafico mensile, ricerca per tag ed export CSV/TXT. Tutti i dati restano sul tuo dispositivo. Gira su **Mac, PC, iOS e Android**. ★ BoduareLabs ©.
 
 ## Funzioni
