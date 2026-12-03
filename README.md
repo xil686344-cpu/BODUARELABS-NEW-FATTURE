@@ -4,6 +4,8 @@
 
 ![Fatture: snap, parse, archive your receipts](docs/screenshot-fatture-en.png)
 
+![Fatture demo: snap, parse, check, archive, step by step](docs/demo-fatture-en.gif)
+
 Web app, your **local invoice and receipt archive**: photograph the receipt, paste its text, auto-extract supplier, date, amount and VAT no. — with sensitive-data warning, current-month total, monthly spending chart, tag search and CSV/TXT export. All data stays on your device. Runs on **Mac, PC, iOS and Android**. ★ BoduareLabs ©.
 
 ## Features
