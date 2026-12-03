@@ -1,0 +1,15 @@
+{
+  "name": "★ Fatture",
+  "short_name": "Fatture",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#14532D",
+  "theme_color": "#14532D",
+  "icons": [
+   {
+    "src": "icon.svg",
+    "sizes": "any",
+    "type": "image/svg+xml"
+   }
+  ]
+}
