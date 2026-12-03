@@ -4,6 +4,8 @@
 
 ![Fatture: fotografieren, auswerten, Belege archivieren](docs/screenshot-fatture-de.png)
 
+![Fatture-Demo: fotografieren, auswerten, prüfen, archivieren, Schritt für Schritt](docs/demo-fatture-de.gif)
+
 Web-App, dein **lokales Rechnungs- und Belegarchiv**: Beleg fotografieren, Text einfügen, automatische Erkennung von Lieferant, Datum, Betrag und USt-Nr. — mit Warnung vor sensiblen Daten, Monatssumme, Monatsdiagramm, Tag-Suche und CSV/TXT-Export. Alles bleibt auf deinem Gerät. Läuft auf **Mac, PC, iOS und Android**. ★ BoduareLabs ©.
 
 ## Funktionen
